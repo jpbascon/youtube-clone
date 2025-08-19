@@ -1,0 +1,131 @@
+.video-preview-grid{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  column-gap: 16px;
+  row-gap: 40px;
+}
+
+@media(max-width: 750px){
+  .video-preview-grid{
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media(min-width:751px) and (max-width: 999px){
+  .video-preview-grid{
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+
+@media(min-width: 1000.1px){
+  .video-preview-grid{
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+}
+ 
+.video-thumbnail-container{
+  margin-bottom: 8px;
+  position: relative;
+}
+
+.video-thumbnail{
+  width: 100%;
+  cursor: pointer;
+}
+
+.video-timestamp{
+  bottom: 8px;
+  right: 5px;
+  position: absolute;
+  background-color: black;
+  color: white;
+  font-size: 12px;
+  padding: 4px;
+  border-radius: 2px;
+}
+
+.video-preview-description{
+  display: grid;
+  grid-template-columns: 50px 1fr;
+}
+
+.channel-picture-container{
+  position: relative;
+  display: inline-block;
+}
+
+.channel-picture-container:hover .channel-profile-overlay{
+  opacity: 1;
+}
+
+.channel-profile-overlay{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+
+  position: absolute;
+  top: 55px;
+  padding: 12px;
+  border-radius: 8px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.15);
+  opacity: 0;
+  transition: opacity 0.15s;
+  z-index: 300;
+  pointer-events: none;
+}
+
+.channel-picture{
+  object-fit: cover;
+  width: 36px;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.profile-overlay{
+  width: 50px;
+  border-radius: 25px;
+}
+
+.profile-description{
+  margin-left: 16px;
+  font-size: 16px;
+  font-weight: 500;
+  width: 200px;
+} 
+
+.profile-name{
+  font-weight: bold;
+  margin-bottom: 4px; 
+}
+
+.profile-subscribers{
+  color: rgb(54, 54, 54);
+  font-weight: 500;
+}
+
+.video-title{
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  line-height: 20px;
+}
+
+.video-description{
+  width: 100%;
+}
+
+.video-author{
+  cursor: pointer;
+  margin-top: 10px;
+  margin-bottom: 4px;
+}
+
+
+.video-author,
+.video-stats{
+  font-size: 12px;
+  color: rgb(105, 105, 105);
+}
